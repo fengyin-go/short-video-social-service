@@ -1,4 +1,4 @@
-# short-video-social-service__009
+# short-video-social-service
 
 ## 构建镜像
 
