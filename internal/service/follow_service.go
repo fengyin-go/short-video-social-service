@@ -20,9 +20,9 @@ func (s *Service) Follow(input model.Follow) (*model.Follow, error) {
 	}
 	exist, err := s.store.GetFollowByPair(input.FollowerID, input.FollowingID)
 	if err == nil {
-	if exist.Status == model.FollowStatusFollowing {
-		return nil, store.ErrConflict
-	}
+		if exist.Status == model.FollowStatusFollowing {
+			return nil, store.ErrConflict
+		}
 		exist.Status = model.FollowStatusFollowing
 		exist.UpdatedAt = time.Now()
 		if err := s.store.UpdateFollow(exist); err != nil {

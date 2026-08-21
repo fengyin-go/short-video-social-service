@@ -3,8 +3,8 @@ package model
 import "time"
 
 const (
-	FollowStatusFollowing   = "following"
-	FollowStatusUnfollowed  = "unfollowed"
+	FollowStatusFollowing  = "following"
+	FollowStatusUnfollowed = "unfollowed"
 )
 
 type Follow struct {
