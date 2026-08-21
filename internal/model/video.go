@@ -6,9 +6,9 @@ import (
 )
 
 const (
-	VideoStatusPublished  = "published"
-	VideoStatusReviewing  = "reviewing"
-	VideoStatusRemoved    = "removed"
+	VideoStatusPublished = "published"
+	VideoStatusReviewing = "reviewing"
+	VideoStatusRemoved   = "removed"
 )
 
 type Video struct {
@@ -58,10 +58,10 @@ func CanTransitionVideo(from, to string) bool {
 }
 
 type VideoFilter struct {
-	Category  string
-	AuthorID  string
-	Status    string
-	Keyword   string
+	Category string
+	AuthorID string
+	Status   string
+	Keyword  string
 }
 
 func (f VideoFilter) Match(v *Video) bool {
